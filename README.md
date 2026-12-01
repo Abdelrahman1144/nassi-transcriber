@@ -8,7 +8,7 @@ Transcribe audio and video to text on your phone with Whisper, fully offline.
 
 تفريغ الصوت والفيديو إلى نص بالعربية وغيرها على الهاتف بدون إنترنت باستخدام Whisper.
 
-![release](https://img.shields.io/github/v/release/Abdelrahman1144/nassi-transcriber?color=2563eb&label=release) ![downloads](https://img.shields.io/github/downloads/Abdelrahman1144/nassi-transcriber/total?color=16a34a&label=downloads) ![platform](https://img.shields.io/badge/platform-Android-3ddc84?logo=android&logoColor=white) ![stars](https://img.shields.io/github/stars/Abdelrahman1144/nassi-transcriber?style=flat&color=eab308) ![min Android](https://img.shields.io/badge/min%20Android-7.0%2B-0d9488) ![engine](https://img.shields.io/badge/engine-whisper.cpp-7c3aed) ![internet](https://img.shields.io/badge/internet-not%20needed-e11d48)
+![release](https://img.shields.io/github/v/release/Abdelrahman1144/voice-writer?color=2563eb&label=release) ![downloads](https://img.shields.io/github/downloads/Abdelrahman1144/voice-writer/total?color=16a34a&label=downloads) ![platform](https://img.shields.io/badge/platform-Android-3ddc84?logo=android&logoColor=white) ![stars](https://img.shields.io/github/stars/Abdelrahman1144/voice-writer?style=flat&color=eab308) ![min Android](https://img.shields.io/badge/min%20Android-7.0%2B-0d9488) ![engine](https://img.shields.io/badge/engine-whisper.cpp-7c3aed) ![internet](https://img.shields.io/badge/internet-not%20needed-e11d48)
 
 [✨ Features](#-features--المزايا) · [🆕 What's new](#-whats-new-in-v11--الجديد-في-النسخة-11) · [📊 Overview](#-overview--نظرة-عامة) · [📱 Screenshots](#-screenshots--لقطات-الشاشة) · [📥 Install](#-install--التثبيت) · [🧠 Models](#-models--النماذج) · [📦 Releases](#-releases--الإصدارات)
 
@@ -44,20 +44,15 @@ Transcribe audio and video to text on your phone with Whisper, fully offline.
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="docs/screenshots/01-home.jpg" width="220" alt="Home"><br><sub>Home<br>الرئيسية</sub></td>
-<td align="center" width="33%"><img src="docs/screenshots/02-add-menu.jpg" width="220" alt="Add menu: upload audio, upload video, record"><br><sub>Add menu: upload audio, upload video, record<br>قائمة الإضافة: رفع صوت، رفع فيديو، تسجيل</sub></td>
-<td align="center" width="33%"><img src="docs/screenshots/03-settings.jpg" width="220" alt="Settings"><br><sub>Settings<br>الإعدادات</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="docs/screenshots/04-model.jpg" width="220" alt="Model choice (base or small)"><br><sub>Model choice (base or small)<br>اختيار النموذج (base أو small)</sub></td>
-<td align="center" width="33%"><img src="docs/screenshots/05-language.jpg" width="220" alt="Speech language"><br><sub>Speech language<br>لغة الكلام</sub></td>
-<td align="center" width="33%"><img src="docs/screenshots/06-threads.jpg" width="220" alt="Thread count"><br><sub>Thread count<br>عدد الخيوط</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/01-pick-audio.jpg" width="220" alt="Pick audio files from the phone library"><br><sub>Pick audio files: name, duration, multi-select<br>اختيار ملفات الصوت: الاسم والمدة وتحديد متعدد</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/02-pick-video.jpg" width="220" alt="Pick videos from the phone library"><br><sub>Pick videos: name, duration, multi-select<br>اختيار الفيديوهات: الاسم والمدة وتحديد متعدد</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/03-pick-video-thumbnails.jpg" width="220" alt="Video picker with thumbnails"><br><sub>Video picker with thumbnails<br>قائمة الفيديوهات مع الصور المصغّرة</sub></td>
 </tr>
 </table>
 
 ## 📥 Install / التثبيت
 
-1. Open the [latest release](https://github.com/Abdelrahman1144/nassi-transcriber/releases/latest) and download `VoiceWriter-v11.apk`. / افتح [آخر إصدار](https://github.com/Abdelrahman1144/nassi-transcriber/releases/latest) ونزّل `VoiceWriter-v11.apk`.
+1. Open the [latest release](https://github.com/Abdelrahman1144/voice-writer/releases/latest) and download `VoiceWriter-v11.apk`. / افتح [آخر إصدار](https://github.com/Abdelrahman1144/voice-writer/releases/latest) ونزّل `VoiceWriter-v11.apk`.
 2. Open the file on your phone. Allow "Install from unknown sources" if Android asks. / افتح الملف على الهاتف. فعّل "التثبيت من مصادر غير معروفة" إن طلب الهاتف.
 3. Package: `app.stt.transcriber`. Minimum Android 7.0 (API 24). / الحزمة: `app.stt.transcriber`. الحد الأدنى أندرويد 7.0 (API 24).
 4. Coming from an older version called نصّي? Installing this APK updates it in place, same package, and your saved transcriptions stay. / جاي من نسخة قديمة اسمها «نصّي»؟ هذا الـAPK يحدّثها فوقها بنفس الحزمة، وتفريغاتك المحفوظة بتضل.
@@ -73,4 +68,4 @@ Both models are downloaded once from Hugging Face, then transcription runs on th
 
 ## 📦 Releases / الإصدارات
 
-All versions 1 to 11 are on the [Releases page](https://github.com/Abdelrahman1144/nassi-transcriber/releases) with notes for each one. APK only for now. / كل النسخ من 1 إلى 11 في [صفحة الإصدارات](https://github.com/Abdelrahman1144/nassi-transcriber/releases) مع شرح ما يخص كل نسخة. الإصدارات APK فقط حالياً.
+All versions 1 to 11 are on the [Releases page](https://github.com/Abdelrahman1144/voice-writer/releases) with notes for each one. APK only for now. / كل النسخ من 1 إلى 11 في [صفحة الإصدارات](https://github.com/Abdelrahman1144/voice-writer/releases) مع شرح ما يخص كل نسخة. الإصدارات APK فقط حالياً.
