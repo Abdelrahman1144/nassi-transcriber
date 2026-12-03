@@ -69,3 +69,11 @@ Both models are downloaded once from Hugging Face, then transcription runs on th
 ## 📦 Releases / الإصدارات
 
 All versions 1 to 11 are on the [Releases page](https://github.com/Abdelrahman1144/voice-writer/releases) with notes for each one. APK only for now. / كل النسخ من 1 إلى 11 في [صفحة الإصدارات](https://github.com/Abdelrahman1144/voice-writer/releases) مع شرح ما يخص كل نسخة. الإصدارات APK فقط حالياً.
+
+**Version numbering / ترقيم النسخ**
+
+- Releases `v1` to `v6` were published under the old name Nassi («نصّي»), with in-app versions 1.0 to 1.6. / النسخ من `v1` إلى `v6` صدرت باسم «نصّي» القديم، ونسخة التطبيق الظاهرة 1.0 إلى 1.6.
+- `v11` is the first release under the new name Voice Writer («كاتب الصوت»). The tag jumps from 6 to 11 because the number now follows the build counter, and the version shown in the app is `11`. / `v11` أول إصدار باسم «كاتب الصوت». القفزة من 6 إلى 11 لأن الرقم صار يتبع عدّاد البناء، والنسخة الظاهرة في التطبيق هي `11`.
+- Going forward, versions continue from 11 (12, 13...), and the tag, the release title and the app version are the same number. / من الآن، الترقيم يكمل من 11 (12 و13...)، ويتطابق الوسم وعنوان الإصدار ونسخة التطبيق.
+
+
